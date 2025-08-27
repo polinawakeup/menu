@@ -1,3 +1,3 @@
-#Задание Menu
+# Задание #1: Menu
 
-![Скрин реализации](<src/assets/Drift Taxi.png>);
+![Скрин реализации](<src/assets/Drift Taxi.png>)
